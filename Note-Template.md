@@ -8,7 +8,7 @@
       Example: the answer to the question is ^here 
 (‘here’ will be hidden in keyword modes)
 
-    * Answer2 for Question1
+    \* Answer2 for Question1
       Note: you can have multiple keywords in one answer:
       Example: The answers are ^green and ^blue
 (‘green’ and ‘blue’ will be hidden in keyword modes)
