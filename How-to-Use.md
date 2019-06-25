@@ -1,5 +1,5 @@
 ## # **-- HOW TO USE: NoteMemorizer, By James Cam Abreu --**
-(inspired by studying for MCSD certification exams)
+### ## (inspired by studying for MCSD certification exams)
 
 •	MCSD format: lots of questions that:
   -	involve keywords 
