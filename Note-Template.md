@@ -6,12 +6,12 @@
     \* Answer1 for Question1
       Note: words with ^ get hidden in 'keyword' modes
       Example: the answer to the question is ^here 
-(‘here’ will be hidden in keyword modes)
+      (‘here’ will be hidden in keyword modes)
 
     \* Answer2 for Question1
       Note: you can have multiple keywords in one answer:
       Example: The answers are ^green and ^blue
-(‘green’ and ‘blue’ will be hidden in keyword modes)
+      (‘green’ and ‘blue’ will be hidden in keyword modes)
 
   \# Question2
     extra line for Q2
