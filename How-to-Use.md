@@ -1,6 +1,6 @@
--- HOW TO USE: NoteMemorizer, By James Cam Abreu --
+# -- HOW TO USE: NoteMemorizer, By James Cam Abreu --
 	
-• Note Memorizer Application:
+## Note Memorizer Application:
   1. Download the source code (github.com/JamCamAbreu/NoteMemorizer)
   2. ‘build’ it in Visual Studio
   3. Create or copy-in your note/.txt file into noteFiles folder (in bin, not source)
@@ -14,7 +14,7 @@
     - noteFiles folder, or (see about debugging above)
 
 
-• Recommended Study Pattern:
+## Recommended Study Pattern:
 
   1. Read each question carefully from your study materials. Try to answer the question as best you can.
 
