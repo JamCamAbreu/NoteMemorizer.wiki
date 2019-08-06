@@ -1,22 +1,5 @@
 -- HOW TO USE: NoteMemorizer, By James Cam Abreu --
-(inspired by studying for MCSD certification exams)
-
-• MCSD format: lots of questions that 
-  - involve keywords 
-  - names of programs or functions
-  - involves a lot of rote-memorization
 	
-
-• examtopics.com/exams/microsoft
-  - More accurate than other sources for MCSD
-  - Has all tests for MCSD
-	
-
-• Note taking
-  - Taking notes manually instead of just looking at questions can help us remember better
-  - The process of organizing notes: more to come
-	
-
 • Note Memorizer Application:
   1. Download the source code (github.com/JamCamAbreu/NoteMemorizer)
   2. ‘build’ it in Visual Studio
