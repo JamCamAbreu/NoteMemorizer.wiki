@@ -7,14 +7,14 @@ Instead, my application focuses on the study session to be two parts:
 * Part 1: Take the notes  
 * Part 2: Review the notes  
 
-In part one, you adopt a VERY simple interface, utilizing the special characters:  
+In **part one**, you adopt a VERY simple interface, utilizing the special characters:  
   ~ for sections/topics,  
   \# for questions  
   \* for answers (questions can have multiple answers)  
   ^ for hiding keywords that you want to memorize in keyword modes  
 _Indentation is not required and only for your own desire._
 
-In part two, you bring your notes into the bin folder of the project, then you load the program and your notes will appear as an option. Simply choose the notes you want to study, how many questions for this session, and get to memorizing!
+In **part two**, you bring your notes into the bin folder of the project, then you load the program and your notes will appear as an option. Simply choose the notes you want to study, how many questions for this session, and get to memorizing!
 
 The latest updates to NoteMemorizer features the ability to traverse back and forth between previous and current questions, and an option to 'review' a question later. 
 
