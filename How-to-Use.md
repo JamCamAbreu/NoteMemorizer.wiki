@@ -16,7 +16,7 @@
 
 • Recommended Study Pattern:
 
-  1. Read each question carefully on examtopics.com. Try to answer the question as best you can.
+  1. Read each question carefully from your study materials. Try to answer the question as best you can.
 
   2. Reveal the answer, see if you were correct
 
@@ -25,14 +25,14 @@
 
   4. If that topic doesn’t exist in your notes yet, create it (use ~ for topic, see template)
 
-  5. Copy and paste the question to your Note-Memorizer notes as a question (use # for question)
+  5. Copy/Paste or Write the question to your Note-Memorizer notes as a question (use # for question)
 
   6. Instead of copying the answer, manually type out the answer into your notes (use * for answer)
 
   7. Think about what words in the answer are important, insert the ^ symbol in front of them
 
-  8. After you’ve collected enough questions from examtopics, play the Note-Memorizer application 
+  8. After you’ve collected enough questions from your study materials, play the Note-Memorizer application 
     several times, first starting with the keyword-first-few-letters mode, and then doing keyword-full mode
 
-  9. Once confident, go back to examtopics, and see how much more accurately and quickly you can pass the test.
+  9. Once confident, go back to your study materials, and see how much more accurately and quickly you can pass the test.
 
