@@ -1,4 +1,4 @@
-# -- HOW TO USE: NoteMemorizer, By James Cam Abreu --
+##  -- HOW TO USE: NoteMemorizer, By James Cam Abreu --
 	
 ## Note Memorizer Application:
   1. Download the source code (github.com/JamCamAbreu/NoteMemorizer)
